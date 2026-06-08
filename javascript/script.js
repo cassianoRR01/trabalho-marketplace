@@ -39,3 +39,20 @@ btnLogin.addEventListener("click", function() {
         alert("Email ou senha incorretos. Tente novamente.");
     }
 });
+
+/*Funcionalidade do dialog do login*/
+
+const modal = document.getElementById("modalLogin");
+
+const btnLogin = document.getElementById("btnLogin");
+
+const fechar = document.getElementById("fechar");
+
+btnLogin.addEventListener("click", () => {
+    modal.showModal();
+});
+
+fechar.addEventListener("click", () => {
+    modal.close();
+});
+

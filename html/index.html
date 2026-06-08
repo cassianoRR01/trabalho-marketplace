@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
-    <script src="../js/script.js" defer></script>
+    <script src="../javascript/script.js" defer></script>
     <title>Marketplace</title>
 </head>
 <body>
-
+    <!--
     <form id="cadastro">
         <label for="nome">Nome:</label>
         <input type="text" id="nome" name="nome" required>
@@ -31,11 +31,44 @@
             <button type="submit" id="btnLogin">Login</button>
         </section>
     </form>
+    -->
     <header>
 
         <nav>
 
-            menu
+            <p>Home</p>
+
+            <p>Produtos</p>
+
+            <p>Sobre nós</p>
+
+            <p>Contato</p>
+
+            <button id="btnLogin">Entrar</button>
+
+            <dialog id="modalLogin">
+
+            <form>
+
+                <h2>Login</h2>
+
+                <input type="email" placeholder="E-mail" required>
+
+                <br><br>
+
+                <input type="password" placeholder="Senha" required>
+
+                <br><br>
+
+                <button type="button">Entrar</button>
+
+                <button type="button" id="fechar">Fechar</button>
+
+            </form>
+
+            </dialog>
+
+            <button>Criar conta</button>
 
         </nav>
 
@@ -62,6 +95,5 @@
         </aside>
 
     </main>
-    
 </body>
 </html>
